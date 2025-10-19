@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FamilyControlsEnabled</key>
+	<true/>
+	<key>NSFamilyControlsAuthorizationDescription</key>
+	<string>This app needs permission to block distracting apps during focus sessions.</string>
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionPointIdentifier</key>
+		<string>com.apple.widgetkit-extension</string>
+	</dict>
+	<key>Privacy - Live Activity Usage Description</key>
+	<string>This app uses Live Activities to show your focus session progress on the Lock Screen</string>
+</dict>
+</plist>
